@@ -1,4 +1,4 @@
-libfdata is a library to provide generic file data cache functions.
+libfdata is a library to provide generic file data functions.
 
 For more information see:
 * [How to build from source](https://github.com/libyal/libfdata/wiki/Building)
