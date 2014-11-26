@@ -6,5 +6,5 @@ Project information:
 
 For more information see:
 * [How to build from source](https://github.com/libyal/libfdata/wiki/Building)
-* [Downloads](https://googledrive.com/host/0B3fBvzttpiiSQkZxeUplRFhPVHc/)
+* [Downloads](https://github.com/libyal/libfdata/releases)
 
