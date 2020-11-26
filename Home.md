@@ -2,7 +2,6 @@ libfdata is a library to provide generic file data functions.
 
 Project information:
 
-
 * Status: alpha
 * Licence: LGPLv3+
 
